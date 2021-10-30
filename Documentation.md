@@ -1,1 +1,1 @@
-App
+[Rendering](https://github.com/SvenWalter201/GinX/wiki/Rendering)
